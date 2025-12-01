@@ -1,0 +1,55 @@
+body {
+    background: #f9f4f9;
+    font-family: "Georgia", serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin-top: 40px;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 32px;
+    color: #a63d7e;
+}
+
+.carta {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.recuerdos-titulo {
+    text-align: center;
+    font-size: 26px;
+    color: #a63d7e;
+    margin-bottom: 20px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}.foto img {
+    width: 100%;
+    height: 260px; /* Ajusta a un alto uniforme */
+    object-fit: cover; /* Recorta elegante para encajar */
+    border-radius: 12px;
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.15);
+}
+
+.foto p {
+    margin-top: 10px;
+    font-size: 16px;
+    color: #6d3c55;
+}
